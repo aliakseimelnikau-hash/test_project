@@ -1,0 +1,16 @@
+{
+  "name": "project_nodejs",
+  "version": "1.0.0",
+  "description": "testtowyj projeeeeeect",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js",
+    "ex": "node express.js"
+  },
+  "author": "LELIK",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "vue": "^3.5.20"
+  }
+}
